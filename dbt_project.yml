@@ -9,6 +9,7 @@ config-version: 2
 # This setting configures which "profile" dbt uses for this project.
 profile: 'default'
 
+<<<<<<< HEAD
 vars:
 
    target_db: DEA_BATCH_SCD2
@@ -17,6 +18,8 @@ vars:
 
    stage_name: DEA_BATCH_SCD2.RAW.DEA_BATCH_SCD2_STAGE
 
+=======
+>>>>>>> 30b7af770ab11e30778ac98e3f9238aaa91b20b1
 # These configurations specify where dbt should look for different types of files.
 # The `model-paths` config, for example, states that models in this project can be
 # found in the "models/" directory. You probably won't need to change these!
